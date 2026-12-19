@@ -1,0 +1,6 @@
+{
+  "name": "Cuộc Đua Khám Phá Châu Phi",
+  "description": "Trò chơi học tập tương tác môn Lịch sử và Địa lí lớp 7 – Bài 9: Vị trí địa lí, đặc điểm tự nhiên châu Phi (Kết nối tri thức với cuộc sống).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
